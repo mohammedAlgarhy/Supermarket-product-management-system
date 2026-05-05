@@ -65,7 +65,6 @@
    ```bash
    git clone https://github.com/mohammedAlgarhy/Supermarket-product-management-system.git
    cd Supermarket-product-management-system
-|---------|-----------|
 
 | [Next.js 14](https://nextjs.org/) | Main Framework (App Router) |
 
